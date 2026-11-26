@@ -5,3 +5,7 @@
 __pycache__/
 .venv/
 .env
+outputs/
+chroma_pdf/
+resultats_pdf/
+main.py

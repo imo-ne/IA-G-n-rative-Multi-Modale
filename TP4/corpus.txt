@@ -1,0 +1,503 @@
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
+
+Les réseaux de neurones artificiels apprennent des représentations à partir de données.
+Un réseau récurrent traite les éléments d'une séquence dans l'ordre et conserve un état caché.
+Les réseaux LSTM utilisent des portes pour contrôler la mémoire et faciliter l'apprentissage des dépendances.
+Le Transformer repose sur le mécanisme d'attention et sur des informations de position.
+L'auto-attention permet à chaque position de combiner des informations provenant d'autres positions.
+Dans un modèle causal, une position ne doit pas accéder aux tokens futurs.
+Un modèle autorégressif prédit le prochain caractère ou le prochain token à partir du contexte disponible.
+La température modifie la distribution de probabilité utilisée pendant l'échantillonnage.
+Une température faible favorise les choix les plus probables.
+Une température élevée produit des sorties plus diverses et parfois moins cohérentes.
+BERT utilise un encodeur bidirectionnel pour reconstruire des mots masqués.
+Le contexte situé à gauche et à droite aide à retrouver le token manquant.
+L'entraînement consiste à comparer les prédictions aux cibles puis à ajuster les paramètres.
+La fonction de perte mesure l'écart entre les sorties du modèle et les valeurs attendues.
+La rétropropagation calcule les gradients nécessaires à la mise à jour des poids.
+Les données de validation servent à choisir un modèle sans utiliser le jeu de test.
+Les données de test permettent d'estimer la capacité de généralisation.
+Une série temporelle contient des observations ordonnées dans le temps.
+La consommation électrique varie selon l'heure, le jour et les habitudes des occupants.
+La puissance active est mesurée en kilowatts dans ce jeu de données.
+Une moyenne horaire permet de construire une série à pas de temps régulier.
+La normalisation facilite l'optimisation lorsque les variables ont des échelles différentes.
+Les statistiques de normalisation doivent être calculées sur la période d'entraînement.
+Une fenêtre glissante transforme une série en exemples d'entrée et en valeurs cibles.
+La persistance consiste à utiliser la dernière observation comme prévision.
+Une référence journalière reprend la valeur observée vingt-quatre heures auparavant.
+La MAE mesure l'erreur absolue moyenne et la RMSE pénalise davantage les grandes erreurs.
+Un modèle plus complexe ne garantit pas une meilleure prévision.
+Il faut comparer les architectures avec un protocole d'évaluation cohérent.
+L'attention multi-têtes apprend plusieurs relations entre les positions d'une séquence.
+Les connexions résiduelles facilitent la circulation de l'information dans les couches profondes.
+La normalisation stabilise les représentations utilisées par le réseau.
+Le masquage causal protège le modèle contre l'accès aux caractères futurs.
+Le masquage aléatoire de BERT sélectionne certaines positions pour l'objectif de reconstruction.
+Les tokens spéciaux délimitent les phrases et identifient les positions de remplissage.
+Le masque de padding empêche l'attention de considérer les positions qui ne contiennent pas de texte.
+L'apprentissage automatique nécessite des données, un objectif et une procédure d'optimisation.
+La qualité des résultats dépend du volume et de la diversité du corpus.
+Un petit modèle pédagogique permet d'observer le fonctionnement d'une architecture.
+Il ne possède pas les connaissances d'un grand modèle préentraîné.
+L'expérience doit être reproductible et les résultats doivent être rapportés honnêtement.
